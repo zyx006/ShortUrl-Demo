@@ -1,0 +1,10 @@
+spring:
+  profiles:
+    active: sqlite
+
+# 日志配置
+logging:
+  level:
+    cn.czyx007: DEBUG
+    org.springframework.web: INFO
+    org.hibernate: INFO
